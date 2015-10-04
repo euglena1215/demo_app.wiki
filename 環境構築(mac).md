@@ -32,4 +32,4 @@ Wiki編集時はこんな感じでした
 `$ mkdir school`  
 
 ##引用
-http://qiita.com/KohtaMiyairi/items/17377feedc7bf9b8c5e8
+[【rbenv+bundler】初心者向けRuby on Rails環境構築ガイド(mac)](http://qiita.com/KohtaMiyairi/items/17377feedc7bf9b8c5e8)
